@@ -21,14 +21,14 @@ public class CalculatorGUI {
     }
 
     private void initializeUI() {
-        frame = new JFrame("Calculadora Java");
+        frame = new JFrame("Calculadora");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        frame.setSize(300, 400);
+        frame.setSize(400, 500);
         frame.setLayout(new BorderLayout());
         frame.setLocationRelativeTo(null);
 
-        display = new JTextField("0");
-        display.setFont(new Font("Arial", Font.BOLD, 36));
+        display = new JTextField("");
+        display.setFont(new Font("Arial", Font.BOLD, 52));
         display.setHorizontalAlignment(JTextField.RIGHT);
         display.setEditable(false);
         display.setBackground(Color.WHITE);
